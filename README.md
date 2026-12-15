@@ -1,13 +1,40 @@
-# Bhargav Vyas
+<h1 align="center" style="color:#58A6FF;">
+  Bhargav Vyas
+</h1>
 
-**Software Engineer | Backend Engineering | AI & LLM Systems**
+<h3 align="center">
+  <span style="color:#58A6FF;">Software Engineer</span>
+  <br/>
+  <span style="color:#8B949E;">
+    Backend Engineering | AI & LLM Systems
+  </span>
+</h3>
 
-I am a software engineer interested in building reliable backend systems, intelligent applications, and scalable software architectures.
+<p align="center">
+  <img src="https://img.shields.io/badge/Backend_Engineering-1F6FEB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI_&_LLM_Systems-8957E5?style=for-the-badge" />
+</p>
 
-My work focuses on backend development, API engineering, database systems, and integrating modern AI technologies into practical applications.
+---
 
-I enjoy understanding systems at an architectural level, solving engineering problems, and turning ideas into functional software.
+<h2>
+  <img src="https://img.shields.io/badge/01-About_Me-1F6FEB?style=flat-square" />
+</h2>
 
+<p>
+  I am a <strong>software engineer</strong> interested in building
+  <strong>reliable backend systems, intelligent applications, and scalable software architectures.</strong>
+</p>
+
+<p>
+  My work focuses on backend development, API engineering, database systems,
+  and integrating modern AI technologies into practical applications.
+</p>
+
+<p>
+  I enjoy understanding systems at an architectural level, solving engineering
+  problems, and turning ideas into functional software.
+</p>
 - **Primary Languages:** Java, JavaScript, Python, TypeScript
 - **Backend:** Spring Boot, Node.js, Express.js, REST APIs
 - **AI Engineering:** LLMs, RAG, Ollama, AI Agents, n8n
@@ -137,7 +164,19 @@ A Java-based application focused on backend development and application architec
 - **Email:** vyasb1503@gmail.com
 
 ---
+<h1 align="center">Bhargav Vyas</h1>
 
+<h3 align="center">
+  Software Engineer
+  <br/>
+  <sub>Backend Engineering | AI & LLM Systems</sub>
+</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Backend_Engineering-007ACC?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI_&_LLM_Systems-6C63FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/Software_Development-00A896?style=flat-square" />
+</p>
 <p align="center">
   <i>Focused on engineering reliable software and building intelligent systems.</i>
 </p>
